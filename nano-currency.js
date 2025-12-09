@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 /*
  * Nano Currency MCP Server
  * Provides tools to send Nano and retrieve account / block info via Nano node RPC

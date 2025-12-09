@@ -1,8 +1,11 @@
 {
-  "name": "nano-currency-mcp-server",
+  "name": "@iflow-mcp/nano-currency-mcp-server",
   "version": "1.0.1",
   "description": "Send Nano currency from AI agents/LLMs",
   "main": "nano-currency.js",
+  "bin": {
+    "nano-currency-mcp-server": "./nano-currency.js"
+  },
   "type": "module",
   "repository": {
     "type": "git",
